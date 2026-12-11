@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Lock } from 'lucide-react';
 import { useI18n } from '@/lib/i18n';
-import { NA_WEBSITES_URL, NA_RESEARCH_URL } from '@/lib/externalLinks';
+import { NA_WEBSITES_URL, NA_RESEARCH_URL, NA_LOCAL_URL } from '@/lib/externalLinks';
 
 export default function ClassroomEcosystemMenu({ open, onClose, scrolled = false }) {
   const { t } = useI18n();
@@ -59,11 +59,13 @@ export default function ClassroomEcosystemMenu({ open, onClose, scrolled = false
       current: true,
     },
     {
-      id: 'business-systems',
+      id: 'local',
+      href: NA_LOCAL_URL,
+      external: true,
       title: t('rooms_business_systems_title'),
       desc: t('rooms_business_systems_desc'),
-      status: t('rooms_status_unavailable'),
-      disabled: true,
+      status: t('rooms_status_active'),
+      disabled: false,
     },
   ];
 

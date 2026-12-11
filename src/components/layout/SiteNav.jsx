@@ -3,9 +3,9 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useI18n, LANGUAGES } from '@/lib/i18n';
 import { useSandRain } from '@/lib/SandRainContext';
-import { Globe, CloudRain, Volume2, ChevronDown, Lock } from 'lucide-react';
+import { Globe, CloudRain, Volume2, ChevronDown } from 'lucide-react';
 import NaRoomsMenu from './NaRoomsMenu';
-import { NA_WEBSITES_URL, NA_RESEARCH_URL } from '@/lib/externalLinks';
+import { NA_WEBSITES_URL, NA_RESEARCH_URL, NA_LOCAL_URL } from '@/lib/externalLinks';
 
 const DEFAULT_AMBIENCE_VOLUME = 12;
 const AMBIENCE_MAX_SCALE = 0.01;
@@ -502,19 +502,19 @@ export default function SiteNav() {
                           <span className="font-sans text-xs text-ink/45 block mt-0.5">{t('rooms_classroom_desc')}</span>
                           <span className="font-sans text-[10px] tracking-widest uppercase text-olive mt-1 block">{t('rooms_status_active')}</span>
                         </button>
-                        <div
-                          role="presentation"
-                          aria-disabled="true"
-                          title={t('rooms_status_unavailable')}
-                          className="text-left cursor-not-allowed opacity-70"
+                        <button
+                          type="button"
+                          onClick={() => {
+                            window.open(NA_LOCAL_URL, '_blank', 'noopener,noreferrer');
+                            setMobileRoomsOpen(false);
+                            setMenuOpen(false);
+                          }}
+                          className="text-left"
                         >
-                          <span className="font-serif text-2xl text-ink/40 block">{t('rooms_business_systems_title')}</span>
-                          <span className="font-sans text-xs text-ink/30 block mt-0.5">{t('rooms_business_systems_desc')}</span>
-                          <span className="font-sans text-[10px] tracking-widest uppercase text-ink/35 mt-1 inline-flex items-center gap-1">
-                            <Lock size={11} strokeWidth={2} aria-hidden="true" />
-                            {t('rooms_status_unavailable')}
-                          </span>
-                        </div>
+                          <span className="font-serif text-2xl text-ink/90 block">{t('rooms_business_systems_title')}</span>
+                          <span className="font-sans text-xs text-ink/45 block mt-0.5">{t('rooms_business_systems_desc')}</span>
+                          <span className="font-sans text-[10px] tracking-widest uppercase text-olive mt-1 block">{t('rooms_status_active')}</span>
+                        </button>
                       </motion.div>
                     )}
                   </AnimatePresence>

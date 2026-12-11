@@ -6,9 +6,12 @@ export const NA_WEBSITES_URL =
 export const NA_RESEARCH_URL =
   import.meta.env.VITE_NA_RESEARCH_URL || 'https://researchstudio-nathan.pages.dev'
 
-/** NA Business Systems — site produit dédié (local business digital systems). */
+/** NA Local — product for local businesses (sites, orders, bookings, quotes). */
+export const NA_LOCAL_URL =
+  import.meta.env.VITE_NA_LOCAL_URL || 'https://nalocalv5-production.up.railway.app/'
+/** @deprecated use NA_LOCAL_URL */
 export const NA_BUSINESS_SYSTEMS_URL =
-  import.meta.env.VITE_NA_BUSINESS_SYSTEMS_URL || 'https://na-business-systems.pages.dev/'
+  import.meta.env.VITE_NA_BUSINESS_SYSTEMS_URL || NA_LOCAL_URL
 
 /** Official profiles */
 export const GITHUB_PROFILE_URL = 'https://github.com/AzoulayNathan'

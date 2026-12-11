@@ -71,7 +71,7 @@ window.NA_DATA = {
       cases: [
         {type:"Business system", title:"Local Presence System", text:"A packaged business system connecting local visibility, qualified requests, quoting and follow-up.", proof:"Offer structure · process design · KPI logic"},
         {type:"Product architecture", title:"Dr Nofuel Commerce Journey", text:"A structured customer journey for compatibility, parts discovery, repair guidance and local service needs.", proof:"Needs mapping · information architecture · service flow"},
-        {type:"Portfolio strategy", title:"NA Offer Architecture", text:"A coherent hierarchy connecting websites, business systems, classroom resources and research work.", proof:"Positioning · portfolio logic · cross-offer navigation"}
+        {type:"Portfolio strategy", title:"NA Offer Architecture", text:"A coherent hierarchy connecting websites, NA Local, classroom resources and research work.", proof:"Positioning · portfolio logic · cross-offer navigation"}
       ]
     },
     {

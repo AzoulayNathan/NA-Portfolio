@@ -59,7 +59,7 @@ window.NA_DATA_FR = {
       cases: [
         {type:"Système business", title:"Local Presence System", text:"Un système business packagé reliant visibilité locale, demandes qualifiées, devis et suivi.", proof:"Structure d’offre · conception de processus · logique KPI"},
         {type:"Architecture produit", title:"Dr Nofuel Commerce Journey", text:"Un parcours client structuré pour compatibilité, pièces, guidance réparation et besoins de service local.", proof:"Cartographie des besoins · architecture d’information · flux de service"},
-        {type:"Stratégie portfolio", title:"NA Offer Architecture", text:"Une hiérarchie cohérente reliant websites, business systems, classroom et travail de recherche.", proof:"Positionnement · logique portfolio · navigation transversale"}
+        {type:"Stratégie portfolio", title:"NA Offer Architecture", text:"Une hiérarchie cohérente reliant websites, NA Local, classroom et travail de recherche.", proof:"Positionnement · logique portfolio · navigation transversale"}
       ]
     },
     "data-analytics": {

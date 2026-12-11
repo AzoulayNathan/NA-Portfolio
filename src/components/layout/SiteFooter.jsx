@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useI18n } from '@/lib/i18n';
-import { NA_WEBSITES_URL, NA_RESEARCH_URL } from '@/lib/externalLinks';
+import { NA_WEBSITES_URL, NA_RESEARCH_URL, NA_LOCAL_URL } from '@/lib/externalLinks';
 
 export default function SiteFooter() {
   const { t } = useI18n();
@@ -14,6 +14,7 @@ export default function SiteFooter() {
     { label: t('rooms_websites_title'), href: NA_WEBSITES_URL, external: true },
     { label: t('rooms_research_title'), href: NA_RESEARCH_URL, external: true },
     { label: t('rooms_classroom_title'), path: '/classroom' },
+    { label: t('rooms_business_systems_title'), href: NA_LOCAL_URL, external: true },
     { label: t('nav_contact'), path: '/contact' },
   ];
 
